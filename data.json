@@ -1,0 +1,23 @@
+{
+  "nodes": [
+    {"id": "Core", "group": 1},
+    {"id": "Selection", "group": 2},
+    {"id": "Force", "group": 2},
+    {"id": "Scale", "group": 2},
+    {"id": "Zoom", "group": 2},
+    {"id": "DOM", "group": 3},
+    {"id": "SVG", "group": 3},
+    {"id": "Data Join", "group": 4}
+  ],
+  "links": [
+    {"source": "Core", "target": "Selection"},
+    {"source": "Core", "target": "Force"},
+    {"source": "Core", "target": "Scale"},
+    {"source": "Core", "target": "Zoom"},
+    {"source": "Selection", "target": "DOM"},
+    {"source": "Selection", "target": "SVG"},
+    {"source": "Selection", "target": "Data Join"},
+    {"source": "Force", "target": "SVG"},
+    {"source": "Zoom", "target": "SVG"}
+  ]
+}

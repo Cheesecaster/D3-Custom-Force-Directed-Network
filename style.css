@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: sans-serif;
+    background: #1a1a24;
+    color: #eee;
+}
+#controls {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 10;
+    display: flex;
+    gap: 10px;
+}
+button {
+    padding: 8px 16px;
+    background: #2d2d44;
+    border: 1px solid #444;
+    color: #eee;
+    cursor: pointer;
+    border-radius: 4px;
+}
+button:hover {
+    background: #3d3d5c;
+}
+svg {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+}
+.link {
+    stroke: #555;
+    stroke-opacity: 0.6;
+    stroke-width: 1.5px;
+}
+.node {
+    cursor: grab;
+}
+.node:active {
+    cursor: grabbing;
+}
+.label {
+    font-size: 12px;
+    fill: #ccc;
+    pointer-events: none;
+    user-select: none;
+}
